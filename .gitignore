@@ -1,0 +1,14 @@
+# Arduino / ESP32 build artifacts
+build/
+*.bin
+*.elf
+*.map
+
+# Optional private Wi-Fi override
+firmware/smart_attendance_esp32/secrets.h
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
